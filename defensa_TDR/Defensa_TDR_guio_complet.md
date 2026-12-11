@@ -107,8 +107,7 @@ Els temps inclouen les pauses i el temps d'assenyalar la pantalla. El guió fa u
 - **Subtítol:** Treball de Recerca · 2n de Batxillerat
 - Christian Navarro · Tutor: Pablo Fayos
 - Institut Duc de Montblanc · Rubí · Curs 2026-2027
-- *Visual:* tres fotos a la dreta, ordenades per mida: **Micro · franquícia** (un Carrefour Express), **Petita · clínica** (una làmpada d'oftalmologia), **Gran · multinacional** (una botiga Zara).
-- *Peu petit:* «Imatges il·lustratives (no són les empreses estudiades)» + crèdits de Wikimedia Commons.
+- *Visual:* a la dreta, la **portada real del teu TDR** (amb ombra), i a sota: «El meu Treball de Recerca».
 
 ### Diapositiva 2 · Índex
 - **Títol:** Què us explicaré
@@ -171,7 +170,7 @@ Els temps inclouen les pauses i el temps d'assenyalar la pantalla. El guió fa u
 | Petita empresa · Serveis mèdics | Microempresa · Franquícia d'alimentació | Gran empresa · Multinacional tèxtil |
 | 🎤 Entrevista al gerent i fundador + balanç oficial | 🎤 Entrevista al titular del negoci | 📄 Només fonts públiques |
 
-- *Fotos a dalt de cada targeta:* clínica i Carrefour → **«Imatge il·lustrativa»** (no són la clínica de Sabadell ni la botiga de Rubí); Inditex → la seu real d'Arteixo. Crèdits de Wikimedia Commons al peu.
+- *Opcional:* si tens fotos teves de la botiga de Rubí o de la clínica (fetes el dia de l'entrevista i amb permís), posa-les a dalt de cada targeta.
 
 ### Diapositiva 9 · Què m'han dit a les entrevistes
 - **Títol:** Què m'han dit a les entrevistes
@@ -346,7 +345,7 @@ Aquests departaments i aquesta jerarquia es dibuixen en un **organigrama**, que 
 
 ### Diapositiva 8 · Les tres empreses · ⏱ 1:05
 
-Amb aquesta base, vaig triar tres empreses de mides i sectors diferents. [👉 Una per una, seguint els colors. Les fotos de la clínica i del Carrefour són il·lustratives: no diguis «aquesta és la clínica»]
+Amb aquesta base, vaig triar tres empreses de mides i sectors diferents. [👉 Una per una, seguint els colors.]
 
 La primera és l'**Instituto Oftalmológico de Sabadell**, una clínica d'oftalmologia amb **14 treballadors**; per tant, una petita empresa. Hi vaig entrevistar el gerent i fundador, i també vaig poder analitzar el seu balanç oficial.
 
