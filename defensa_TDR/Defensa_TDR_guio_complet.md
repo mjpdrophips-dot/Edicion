@@ -107,7 +107,7 @@ Els temps inclouen les pauses i el temps d'assenyalar la pantalla. El guió fa u
 - **Subtítol:** Treball de Recerca · 2n de Batxillerat
 - Christian Navarro · Tutor: Pablo Fayos
 - Institut Duc de Montblanc · Rubí · Curs 2026-2027
-- *Visual:* a la dreta, la **portada real del teu TDR** (amb ombra), i a sota: «El meu Treball de Recerca».
+- *Visual:* tres siluetes d'edificis de mida creixent (Micro / Petita / Gran) amb els tres colors.
 
 ### Diapositiva 2 · Índex
 - **Títol:** Què us explicaré
