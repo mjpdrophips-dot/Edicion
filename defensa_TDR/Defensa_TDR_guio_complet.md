@@ -107,7 +107,8 @@ Els temps inclouen les pauses i el temps d'assenyalar la pantalla. El guió fa u
 - **Subtítol:** Treball de Recerca · 2n de Batxillerat
 - Christian Navarro · Tutor: Pablo Fayos
 - Institut Duc de Montblanc · Rubí · Curs 2026-2027
-- *Visual:* tres siluetes d'edificis de mida creixent (petit / mitjà / gran) amb els tres colors.
+- *Visual:* tres fotos a la dreta, ordenades per mida: **Micro · franquícia** (un Carrefour Express), **Petita · clínica** (una làmpada d'oftalmologia), **Gran · multinacional** (una botiga Zara).
+- *Peu petit:* «Imatges il·lustratives (no són les empreses estudiades)» + crèdits de Wikimedia Commons.
 
 ### Diapositiva 2 · Índex
 - **Títol:** Què us explicaré
@@ -141,6 +142,7 @@ Els temps inclouen les pauses i el temps d'assenyalar la pantalla. El guió fa u
     🎤 **2 entrevistes presencials** (mateix qüestionari de 14 preguntes, 4 blocs)
     📊 **Anàlisi de balanços** (comptes oficials)
     🔢 **Matriu d'avaluació** (7 ítems · escala 1–5)
+- *Imatge:* miniatures de dues pàgines reals dels qüestionaris (Annex II i Annex III), una sobre l'altra.
 - **Avís destacat:** Inditex: **sense entrevista** → només fonts públiques (estats financers auditats, informe anual i de sostenibilitat)
 
 ### Diapositiva 6 · Marc teòric: el que he après
@@ -168,6 +170,8 @@ Els temps inclouen les pauses i el temps d'assenyalar la pantalla. El guió fa u
 | **14** treballadors | **9** treballadors | **+163.000** treballadors |
 | Petita empresa · Serveis mèdics | Microempresa · Franquícia d'alimentació | Gran empresa · Multinacional tèxtil |
 | 🎤 Entrevista al gerent i fundador + balanç oficial | 🎤 Entrevista al titular del negoci | 📄 Només fonts públiques |
+
+- *Fotos a dalt de cada targeta:* clínica i Carrefour → **«Imatge il·lustrativa»** (no són la clínica de Sabadell ni la botiga de Rubí); Inditex → la seu real d'Arteixo. Crèdits de Wikimedia Commons al peu.
 
 ### Diapositiva 9 · Què m'han dit a les entrevistes
 - **Títol:** Què m'han dit a les entrevistes
@@ -216,6 +220,7 @@ Els temps inclouen les pauses i el temps d'assenyalar la pantalla. El guió fa u
 - **Requadre fons de maniobra:**
   - Clínica: **positiu** (AC − PC ≈ +56.000 €): necessita caixa per no quedar-se sense liquiditat
   - Inditex: creditors (8.587) > existències + deutors (4.415) → **fons de maniobra operatiu ≈ −4.172 M€** → cobra abans de pagar (poder de negociació)
+- *Imatges:* entre la taula i el requadre, miniatures dels **balanços reals** (Annex IV de la clínica i Annex V d'Inditex).
 - *Nota petita al peu:* FM comptable d'Inditex (AC − PC) = +5.519 M€; el negatiu és l'operatiu (sense caixa ni inversions temporals). Fonts: Annex IV i V.
 
 ### Diapositiva 12 · Matriu d'avaluació
@@ -341,7 +346,7 @@ Aquests departaments i aquesta jerarquia es dibuixen en un **organigrama**, que 
 
 ### Diapositiva 8 · Les tres empreses · ⏱ 1:05
 
-Amb aquesta base, vaig triar tres empreses de mides i sectors diferents. [👉 Una per una, seguint els colors]
+Amb aquesta base, vaig triar tres empreses de mides i sectors diferents. [👉 Una per una, seguint els colors. Les fotos de la clínica i del Carrefour són il·lustratives: no diguis «aquesta és la clínica»]
 
 La primera és l'**Instituto Oftalmológico de Sabadell**, una clínica d'oftalmologia amb **14 treballadors**; per tant, una petita empresa. Hi vaig entrevistar el gerent i fundador, i també vaig poder analitzar el seu balanç oficial.
 
