@@ -1,4 +1,4 @@
-# Defensa del TDR: «La influència de la dimensió de l'empresa en el grau de detall i formalització del pla d'empresa»
+# Defensa del TDR (versió adaptada a la rúbrica): «La influència de la dimensió de l'empresa en el grau de detall i formalització del pla d'empresa»
 
 Christian Navarro · 2n Batxillerat C · Institut Duc de Montblanc (Rubí) · Tutor: Pablo Fayos
 
@@ -9,6 +9,9 @@ Material preparat a partir del TDR (68 pàgines, inclosos els annexos I–V). To
 ## 0. ABANS DE RES: incoherències que he trobat al TDR (llegeix-ho primer)
 
 Me pediste que te avisara antes de inventarme una solución. Estas son las contradicciones y los errores que he encontrado, ordenados de más a menos graves. En la presentación **no he corregido tus datos por mi cuenta**: he evitado repetir lo que es claramente erróneo y he dejado preparada una respuesta por si el tribunal pregunta.
+
+### ⚠️ 0. Duración: la rúbrica pide 18–20 minutos, no 15
+En la rúbrica, «Temps / Excel·lent» es **18–20 minutos**; entre 15 y 18 es solo «Bé». Tú me habías pedido 15, así que **he rehecho el guion para que dure unos 19 minutos** (14 diapositivas). Si tu tutor te ha dicho otra cosa, confírmalo con él.
 
 ### ⚠️ 1. La puntuación de la clínica en la matriz contradice su propia entrevista (lo más grave)
 En la matriz (Taula 10) el Instituto Oftalmológico saca **9/35** y la justificación dice que «opera sense pla escrit formal», que el DAFO es «inexistent», que hace «gestió del dia a dia» y que tiene una «estructura plana on tothom assumeix múltiples rols». Pero en la entrevista (Annex III) el gerente marcó:
@@ -22,17 +25,17 @@ Además, en la matriz y en su conclusión la clínica se llama **«Microempresa�
 
 **Consecuencia:** con esos datos, el orden por tamaño no es limpio. Carrefour (9 trabajadores) tiene más puntos que la clínica (14). Tu TDR ya lo explica por el modelo de franquicia, y eso es correcto, pero un miembro del tribunal que lea el Annex III puede preguntar por qué la clínica tiene un 1 en «Pla d'empresa formal» si dice que tiene uno.
 **Qué he hecho:** en las diapositivas mantengo tus puntuaciones (9/20/35), porque son tu resultado, y llamo a la clínica «petita empresa (14 treballadors)». Tienes una respuesta preparada en la pregunta 1 del apartado E.
-**Tienes que decidir:** si todavía puedes corregir el TDR, revisa la matriz de la clínica. Si cambias las notas, dímelo y actualizo la diapositiva 10 y las conclusiones.
+**Tienes que decidir:** si todavía puedes corregir el TDR, revisa la matriz de la clínica. Si cambias las notas, dímelo y actualizo la diapositiva 11 y las conclusiones.
 
 ### ⚠️ 2. El «fondo de maniobra» de Inditex (−4.173 M€) no es AC − PC
 El TDR define FM = Actiu Corrent − Passiu Corrent, pero con el balance del Annex V:
 - AC 15.691 − PC 10.172 = **+5.519 M€** (positivo) **[càlcul propi]**
 - La cifra −4.172/−4.173 sale de **existències 3.249 + deutors 1.166 − creditors 8.587**, que es un fondo de maniobra *operativo o comercial* (sin contar caja ni inversiones temporales). **[càlcul propi]**
 
-La idea de tu TDR sigue siendo válida (Inditex debe a sus proveedores más de lo que tiene en stock y en deudores, así que cobra antes de pagar), pero si dices «FM = AC − PC = −4.173» y alguien hace la resta, te pillan. **En la presentación lo he puesto bien explicado** (diapositiva 9) y en el guion hablo de «fons de maniobra operatiu». Para la clínica, AC 139.363 € − PC 83.040 € = **+56.323 €** **[càlcul propi]**, que confirma lo que dice el TDR (positivo).
+La idea de tu TDR sigue siendo válida (Inditex debe a sus proveedores más de lo que tiene en stock y en deudores, así que cobra antes de pagar), pero si dices «FM = AC − PC = −4.173» y alguien hace la resta, te pillan. **En la presentación lo he puesto bien explicado** (diapositiva 10) y en el guion hablo de «fons de maniobra operatiu». Para la clínica, AC 139.363 € − PC 83.040 € = **+56.323 €** **[càlcul propi]**, que confirma lo que dice el TDR (positivo).
 
 ### ⚠️ 3. El balance de la clínica es de 2015
-El Annex IV tiene fecha **31/12/2015**, y el de Inditex es de **31/01/2026**. El TDR no lo comenta. No cambia las conclusiones sobre la estructura, pero el tribunal lo puede ver. Lo he incluido como limitación (diapositiva 12) y tienes la respuesta en la pregunta 4.
+El Annex IV tiene fecha **31/12/2015**, y el de Inditex es de **31/01/2026**. El TDR no lo comenta. No cambia las conclusiones sobre la estructura, pero el tribunal lo puede ver. Lo he incluido como limitación (diapositiva 14) y tienes la respuesta en la pregunta 4.
 
 ### ⚠️ 4. Inditex: el Annex I parece una entrevista, pero no lo es, y hay datos sin fuente
 - El Annex I usa el formato de entrevista con casillas marcadas, pero el entrevistado son «Fonts corporatives / Informes oficials». Hay que dejar claro que **no hablaste con nadie de Inditex**. En la P5 está marcado «Sí, desenvolupat pròpiament» para el plan de empresa inicial, y eso no se puede saber con fuentes públicas.
@@ -60,26 +63,30 @@ El apartado 7 dice que la hipótesis «queda **totalment validada**» y que los 
 
 ---
 
-## A. Estructura general de la presentació (12 diapositives · ~15:00 min)
+## A. Estructura general de la presentació (14 diapositives · ~19 min)
 
-| # | Diapositiva | Temps | Acumulat |
-|---|---|---|---|
-| 1 | Portada | 0:20 | 0:20 |
-| 2 | Per què aquest tema | 1:00 | 1:20 |
-| 3 | Hipòtesi i objectius | 1:05 | 2:25 |
-| 4 | Metodologia | 1:10 | 3:35 |
-| 5 | Marc teòric: el que he après | 1:30 | 5:05 |
-| 6 | Les tres empreses analitzades | 1:00 | 6:05 |
-| 7 | Què m'han dit a les entrevistes | 2:05 | 8:10 |
-| 8 | Bloc 1: organització i gestió comparades | 1:30 | 9:40 |
-| 9 | Bloc 2: els balanços | 1:30 | 11:10 |
-| 10 | Matriu d'avaluació (1–5) | 1:25 | 12:35 |
-| 11 | Conclusions i contrast de la hipòtesi | 1:40 | 14:15 |
-| 12 | Limitacions, línies de futur i agraïment | 0:45 | 15:00 |
+> ⚠️ **Canvi respecte a la primera versió:** la rúbrica de l'institut demana **18–20 minuts** per a l'«Excel·lent» (15–18 ja és només «Bé»). Per això ara la presentació té 14 diapositives i dura uns 19 minuts. Si el teu tutor t'ha dit expressament 15 minuts, pregunta-li quin temps val, perquè la rúbrica diu una altra cosa.
 
-Repartiment: introducció, metodologia i teoria ~5 min; part pràctica ~7:30 min (el gruix); conclusions i tancament ~2:25 min. El guió fa unes 2.100 paraules, que a un ritme tranquil (~140 paraules/minut) i amb les pauses donen uns 15 minuts.
+| # | Part | Diapositiva | Temps | Acumulat |
+|---|---|---|---|---|
+| 1 | Introducció | Portada + pregunta inicial | 0:30 | 0:30 |
+| 2 | Introducció | Índex (3 parts) | 0:30 | 1:00 |
+| 3 | Introducció | Per què aquest tema | 1:15 | 2:15 |
+| 4 | Introducció | Hipòtesi i objectius | 1:20 | 3:35 |
+| 5 | Introducció | Metodologia | 1:20 | 4:55 |
+| 6 | Cos | Marc teòric: el que he après | 1:45 | 6:40 |
+| 7 | Cos | Les tres empreses analitzades | 1:10 | 7:50 |
+| 8 | Cos | Què m'han dit a les entrevistes | 2:30 | 10:20 |
+| 9 | Cos | Bloc 1: organització i gestió comparades | 1:45 | 12:05 |
+| 10 | Cos | Bloc 2: els balanços | 1:45 | 13:50 |
+| 11 | Cos | Matriu d'avaluació (1–5) | 1:40 | 15:30 |
+| 12 | Conclusió | Objectius assolits | 1:00 | 16:30 |
+| 13 | Conclusió | La hipòtesi: es confirma, amb matisos | 1:40 | 18:10 |
+| 14 | Conclusió | Limitacions, línies de futur i agraïment | 1:00 | 19:10 |
 
-**Punts de control del rellotge:** quan comencis la diapositiva 5 hauries de ser al minut 3:35; a la 7, al 6:05; a la 10, al 11:10. Si vas tard, retalla la diapositiva 8 (és la que es pot resumir més).
+Repartiment: **introducció** (diapositives 1–5) 4:55 · **cos** (6–11) 10:35 · **conclusió** (12–14) 3:40. Això segueix el criteri «Ordre i estructura» de la rúbrica: les tres parts es veuen clarament i s'anuncien a la diapositiva 2.
+
+**Punts de control del rellotge:** quan comencis la diapositiva 6 hauries de portar 4:55; a la 8, 7:50; a la 11, 13:50; a la 13, 16:30. Si vas tard, fes servir els blocs ✂️ de les diapositives 9 i 10. Si vas d'hora, afegeix els blocs ➕ de les diapositives 6 i 8.
 
 ---
 
@@ -92,13 +99,21 @@ Repartiment: introducció, metodologia i teoria ~5 min; part pràctica ~7:30 min
 ---
 
 ### Diapositiva 1 · Portada
+- *Nou:* la pregunta inicial al tribunal es diu en veu alta (no cal posar-la a la diapositiva).
 - **Títol:** La influència de la dimensió de l'empresa en el grau de detall i formalització del pla d'empresa
 - **Subtítol:** Treball de Recerca · 2n de Batxillerat
 - Christian Navarro · Tutor: Pablo Fayos
 - Institut Duc de Montblanc · Rubí · Curs 2026-2027
 - *Visual:* tres siluetes d'edificis de mida creixent (petit / mitjà / gran) amb els tres colors.
 
-### Diapositiva 2 · Per què aquest tema?
+### Diapositiva 2 · Índex
+- **Títol:** Què us explicaré
+- 3 blocs en fila, numerats i amb el color de cada part:
+  ① **Introducció:** per què aquest tema · hipòtesi i objectius · metodologia
+  ② **Cos del treball:** marc teòric · tres empreses · entrevistes · balanços · matriu
+  ③ **Conclusions:** objectius assolits · hipòtesi · limitacions
+
+### Diapositiva 3 · Per què aquest tema?
 - **Títol:** Per què aquest tema?
 - 4 targetes amb icona:
   1. 💼 **Interès per l'empresa** i l'emprenedoria
@@ -106,7 +121,7 @@ Repartiment: introducció, metodologia i teoria ~5 min; part pràctica ~7:30 min
   3. 🎯 **Eina clau:** pot influir en l'èxit o el fracàs d'un projecte
   4. 👩‍💼 **Motiu personal:** la meva mare, 25 anys gestionant una empresa
 
-### Diapositiva 3 · Hipòtesi i objectius
+### Diapositiva 4 · Hipòtesi i objectius
 - **Títol:** Hipòtesi i objectius
 - **Requadre destacat (hipòtesi):** «El pla d'empresa té un grau de formalització i detall superior en les empreses de major dimensió i assumeix un paper més estructurat en la planificació i la presa de decisions.»
 - **Objectiu principal:** analitzar si la dimensió influeix en el grau de detall del pla d'empresa.
@@ -115,7 +130,7 @@ Repartiment: introducció, metodologia i teoria ~5 min; part pràctica ~7:30 min
   ② Comparar → empreses reals de mides diferents
   ③ Contrastar → teoria vs. pràctica: es confirma o es refuta?
 
-### Diapositiva 4 · Metodologia
+### Diapositiva 5 · Metodologia
 - **Títol:** Metodologia
 - Dues columnes:
   - **Part teòrica:** llibres d'Economia (4t ESO, 1r i 2n Batx.), Generalitat (Guia del Pla d'Empresa), Plataforma ONE, IDESCAT, INE
@@ -125,14 +140,14 @@ Repartiment: introducció, metodologia i teoria ~5 min; part pràctica ~7:30 min
     🔢 **Matriu d'avaluació** (7 ítems · escala 1–5)
 - **Avís destacat:** Inditex: **sense entrevista** → només fonts públiques (estats financers auditats, informe anual i de sostenibilitat)
 
-### Diapositiva 5 · Marc teòric: el que he après
+### Diapositiva 6 · Marc teòric: el que he après
 - **Títol:** Marc teòric: el que he après
 - **Bloc 1, classificació (Comissió Europea):** Micro < 10 · Petita 10–49 · Mitjana 50–249 · Gran ≥ 250 treballadors
 - **Dada gran:** **94,2 %** de les 618.781 empreses de Catalunya tenen 0–9 assalariats · només el **0,5 %** en tenen 200 o més *(IDESCAT, 2025)*
 - **Bloc 2, procés administratiu:** Planificar → Organitzar → Dirigir → Controlar (el pla d'empresa és a «Planificar»)
 - **Bloc 3, idea clau:** + mida = + departaments, + coordinació, + control formal (auditories)… però el **sector i l'activitat** també hi influeixen
 
-### Diapositiva 6 · Les tres empreses analitzades
+### Diapositiva 7 · Les tres empreses analitzades
 - **Títol:** Tres empreses, tres mides
 - 3 targetes (amb el color de cada empresa):
 
@@ -142,7 +157,7 @@ Repartiment: introducció, metodologia i teoria ~5 min; part pràctica ~7:30 min
 | Petita empresa · Serveis mèdics | Microempresa · Franquícia d'alimentació | Gran empresa · Multinacional tèxtil |
 | 🎤 Entrevista al gerent i fundador + balanç oficial | 🎤 Entrevista al titular del negoci | 📄 Només fonts públiques |
 
-### Diapositiva 7 · Què m'han dit a les entrevistes
+### Diapositiva 8 · Què m'han dit a les entrevistes
 - **Títol:** Què m'han dit a les entrevistes
 - Dues columnes:
 
@@ -158,7 +173,7 @@ Repartiment: introducció, metodologia i teoria ~5 min; part pràctica ~7:30 min
 - **Dada destacada (Carrefour):** Punt mort **1,44 M€/any ≈ 4.000 €/dia** · Vendes ≈ **4.700 €/dia** → marge de seguretat **16 %**
 - **Cita:** «No crec que una empresa fracassi només per la seva mida; moltes vegades el problema és no controlar els costos o no conèixer bé els clients.» (titular del Carrefour Express)
 
-### Diapositiva 8 · Bloc 1: organització i gestió comparades
+### Diapositiva 9 · Bloc 1: organització i gestió comparades
 - **Títol:** Bloc 1: com s'organitzen i com decideixen
 - Taula amb icones (els colors de les empreses a les capçaleres):
 
@@ -172,7 +187,7 @@ Repartiment: introducció, metodologia i teoria ~5 min; part pràctica ~7:30 min
 
 - **Missatge inferior:** La formalització augmenta amb la mida… però el model de negoci (franquícia) també hi pesa.
 
-### Diapositiva 9 · Bloc 2: els balanços
+### Diapositiva 10 · Bloc 2: els balanços
 - **Títol:** Bloc 2: com canvia el balanç amb la mida
 - Taula comparativa:
 
@@ -191,15 +206,23 @@ Repartiment: introducció, metodologia i teoria ~5 min; part pràctica ~7:30 min
   - Inditex: creditors (8.587) > existències + deutors (4.415) → **fons de maniobra operatiu ≈ −4.172 M€** → cobra abans de pagar (poder de negociació)
 - *Nota petita al peu:* FM comptable d'Inditex (AC − PC) = +5.519 M€; el negatiu és l'operatiu (sense caixa ni inversions temporals). Fonts: Annex IV i V.
 
-### Diapositiva 10 · Matriu d'avaluació
+### Diapositiva 11 · Matriu d'avaluació
 - **Títol:** Matriu d'avaluació: formalització i complexitat
 - **Gràfic de barres horitzontal (sobre 35):** Clínica **9** · Carrefour Express **20** · Inditex **35**
 - Al costat, la llista dels 7 ítems (escala 1–5): pla d'empresa formal · nivell de detall · definició d'objectius · horitzó temporal · DAFO · previsions econòmiques · definició de responsabilitats
 - **Requadre d'atenció:** La franquícia (9 treballadors) supera la clínica (14) → **el model de negoci també compta**
 - *Nota petita:* Inditex puntuat a partir de documents públics, no del seu pla intern.
 
-### Diapositiva 11 · Conclusions i contrast de la hipòtesi
-- **Títol:** Conclusions: la hipòtesi es confirma, amb matisos
+### Diapositiva 12 · Objectius assolits
+- **Títol:** He complert els objectius?
+- Els tres passos de la diapositiva 4, ara amb un ✔:
+  ✔ **Conèixer:** classificació, organització interna i pla d'empresa
+  ✔ **Comparar:** 3 empreses · 2 entrevistes · 2 balanços · 1 matriu
+  ✔ **Contrastar:** la teoria ja avisava que el sector i l'activitat també compten, i la pràctica ho confirma
+- *Frase inferior:* Objectius assolits, amb les limitacions que comento al final
+
+### Diapositiva 13 · La hipòtesi: es confirma, amb matisos
+- **Títol:** Es confirma la hipòtesi? Sí, amb matisos
 - **Bloc verd ✅ «Es confirma»:**
   - Dels extrems (clínica → Inditex): més mida = més formalització, més departaments, més control
   - Matriu: de 9 a 35 punts
@@ -209,7 +232,7 @@ Repartiment: introducció, metodologia i teoria ~5 min; part pràctica ~7:30 min
   - Tenir un pla ≠ fer-lo servir: la clínica revisa el seu pla; la franquícia es guia per les eines de la central
 - **Frase final:** Sigui quina sigui la mida, totes controlen els seus números.
 
-### Diapositiva 12 · Limitacions, futur i gràcies
+### Diapositiva 14 · Limitacions, futur i gràcies
 - **Títol:** Limitacions i línies de futur
 - **Limitacions:** només 3 empreses i de sectors diferents · Inditex sense entrevista · sense balanç de la franquícia · balanç de la clínica de 2015
 - **Futur:** digitalització i IA en la planificació de les pimes · impacte de les franquícies en la gestió dels negocis de proximitat
@@ -217,209 +240,424 @@ Repartiment: introducció, metodologia i teoria ~5 min; part pràctica ~7:30 min
 
 ---
 
-## C. Guió oral complet (en català, ~2.100 paraules ≈ 15 min)
+## C. Guió oral complet amb indicacions d'actuació (en català · ~19 min)
 
-> Ritme de referència: unes 140 paraules per minut, que és un ritme tranquil. Els **[PAUSA]** són per respirar i deixar que el tribunal miri la diapositiva. Les paraules en **negreta** són les que convé remarcar amb la veu.
-
----
-
-### Diapositiva 1 · Portada · ⏱ 0:20
-
-Bon dia a tots. Em dic Christian Navarro, soc de segon de Batxillerat C, i avui us presentaré el meu treball de recerca, que es titula **«La influència de la dimensió de l'empresa en el grau de detall i formalització del pla d'empresa»**. El meu tutor ha estat en Pablo Fayos. **[PAUSA]**
-
----
-
-### Diapositiva 2 · Per què aquest tema · ⏱ 1:00
-
-Començaré explicant per què vaig triar aquest tema.
-
-Sempre m'ha interessat el món de l'empresa, però sobretot **la part que no es veu**. Quan entres en una botiga veus el producte, però no veus com s'organitzen per dins ni qui pren les decisions.
-
-Un bon exemple és el **pla d'empresa**: és una eina que pot influir en l'èxit o el fracàs d'un projecte, però normalment és un document intern que el públic no veu mai.
-
-També hi ha un motiu personal. La meva mare fa **vint-i-cinc anys** que treballa a la mateixa empresa, hi porta part de la gestió i va estudiar administració d'empreses. Sempre ha estat una persona a seguir per a mi.
-
-I, a més, és un tema que em pot servir de cara al futur. **[PAUSA]**
-
-*(Transició)* Amb tot això al cap, em vaig fer una pregunta molt concreta.
+> **Com llegir aquest guió**
+> - El text normal és **el que dius**. El que va entre claudàtors amb una icona és **el que fas** (no es diu en veu alta):
+>   👀 mirada · ✋ gest · 👉 assenyalar la pantalla · ⏸ pausa · 🐢 més a poc a poc · 🔊 més volum o més èmfasi · 🚶 moviment
+> - Ritme de referència: unes 140 paraules per minut, un ritme tranquil. El guió fa unes 2.500 paraules: amb les pauses i el temps d'assenyalar la pantalla dona **uns 19 minuts (entre 18:30 i 19:30)**, al mig de la franja «Excel·lent» de la rúbrica (18–20 min).
+> - Els blocs **[➕ AMPLIACIÓ OPCIONAL]** només els dius si, en assajar, et queda menys de 18 minuts. Els blocs **[✂️ ES POT RETALLAR]** els saltes si et passes de 20.
+> - Les paraules en **negreta** són les que has de remarcar amb la veu.
 
 ---
 
-### Diapositiva 3 · Hipòtesi i objectius · ⏱ 1:05
+### Diapositiva 1 · Portada · ⏱ 0:30
 
-La pregunta era: **una empresa gran planifica de manera diferent que una de petita?** A partir d'aquí vaig plantejar aquesta hipòtesi: *(la llegeixo)* «El pla d'empresa té un grau de formalització i detall superior en les empreses de major dimensió i assumeix un paper més estructurat en la planificació i la presa de decisions.»
+[🚶 Posa't al costat de la pantalla, no darrere de l'ordinador. Peus ferms, mans a l'altura de la cintura. 👀 Abans de dir res, mira el tribunal un segon i somriu.]
 
-Dit més fàcil: jo esperava que, **com més gran és una empresa, més detallat i més escrit tindria el pla, i més el faria servir per decidir**.
+Bon dia. Em dic Christian Navarro, soc alumne de segon de Batxillerat C, i avui us presentaré el meu treball de recerca: **«La influència de la dimensió de l'empresa en el grau de detall i formalització del pla d'empresa»**. El meu tutor ha estat en Pablo Fayos.
 
-Per comprovar-ho em vaig marcar un objectiu principal, que és analitzar si la dimensió influeix en el grau de detall del pla d'empresa. I els objectius específics es poden resumir en tres passos: primer, **conèixer** la teoria sobre les empreses i el pla d'empresa. Segon, **comparar** empreses reals de mides diferents. I tercer, **contrastar** la teoria amb la pràctica per veure si la hipòtesi es confirma o no. **[PAUSA]**
-
-*(Transició)* I per fer aquests tres passos he seguit aquesta metodologia.
+[⏸] Abans de començar, us vull fer una pregunta: [👀 mira'ls un per un] **creieu que una botiga de barri i una multinacional com Inditex planifiquen de la mateixa manera?** [⏸ 2 segons] Aquesta és, més o menys, la pregunta que ha guiat tot el meu treball.
 
 ---
 
-### Diapositiva 4 · Metodologia · ⏱ 1:10
+### Diapositiva 2 · Índex · ⏱ 0:30
 
-El treball té dues parts. Per a la **part teòrica** he fet servir els llibres d'Economia d'ESO i de Batxillerat i webs institucionals, com la guia del pla d'empresa de la Generalitat o l'IDESCAT.
+La presentació tindrà tres parts. [✋ Compta amb els dits: u, dos, tres]
 
-La **part pràctica** és la més important i té tres eines. La primera són les **entrevistes**: vaig passar el mateix qüestionari, de catorze preguntes en quatre blocs, a dues empreses, una clínica d'oftalmologia i un supermercat franquiciat. La segona és l'**anàlisi de balanços** amb documents comptables oficials. I la tercera és una **matriu d'avaluació**, on puntuo de l'1 al 5 set aspectes de la planificació de cada empresa.
-
-Aquí vull deixar clara una cosa. **Amb Inditex no vaig poder fer cap entrevista**, perquè és pràcticament impossible arribar a la direcció d'una multinacional així. Les seves dades surten de **fonts públiques**, com els estats financers auditats. Per tant, **no conec el seu pla d'empresa intern**: analitzo el que l'empresa publica. **[PAUSA]**
-
-*(Transició)* Abans d'entrar a la part pràctica, us explico molt ràpid què he après a la teoria.
+**Primer**, la introducció: per què vaig triar el tema, la hipòtesi, els objectius i com he fet la recerca. **Després**, el cos del treball: una mica de teoria i, sobretot, la part pràctica, amb les entrevistes i la comparació de tres empreses. I **per acabar**, les conclusions: si he complert els objectius i si la hipòtesi es confirma o no.
 
 ---
 
-### Diapositiva 5 · Marc teòric · ⏱ 1:30
+### Diapositiva 3 · Per què aquest tema · ⏱ 1:15
 
-De la teoria em quedo amb tres idees.
+Comencem, doncs, per la introducció. Per què aquest tema?
 
-La primera és **com es mesura la mida d'una empresa**. Segons la Comissió Europea, una microempresa té menys de 10 treballadors; una petita, entre 10 i 49; una mitjana, entre 50 i 249; i una gran empresa, 250 o més. Jo he fet servir aquest criteri.
+Sempre m'ha interessat el món de l'empresa i l'emprenedoria, però sobretot **la part que no es veu**. Penseu en una botiga on aneu cada setmana. Hi veieu els productes, els preus i els treballadors, però no veieu com s'organitzen per dins, qui pren les decisions o si tenen algun document que els digui cap on han d'anar. [✋ Mà oberta cap al públic] Aquesta part gairebé no es mostra, però és la que fa que l'empresa funcioni.
 
-I una dada que em va sorprendre: a Catalunya, el 2025, el **94,2 %** de les empreses tenien menys de deu assalariats, i només el **0,5 %** en tenien 200 o més. Gairebé totes les empreses que tenim al voltant són molt petites.
+Un bon exemple és el **pla d'empresa**. És una eina que fan servir molts emprenedors i que pot influir en l'èxit o el fracàs d'un projecte, però normalment és un document intern que el públic no veu mai.
 
-La segona idea és el **procés administratiu**: planificar, organitzar, dirigir i controlar. El pla d'empresa forma part de la planificació: ajuda a decidir si un projecte és viable i té apartats com el màrqueting, l'organització i, sobretot, la part econòmica i financera, que és la que acostuma a demanar més detall.
+També hi ha un motiu personal. La meva mare fa **vint-i-cinc anys** que treballa a la mateixa empresa, hi porta una part important de la gestió i va estudiar administració d'empreses. Sempre ha estat una persona a seguir per a mi.
 
-I la tercera idea és que, segons la teoria, quan una empresa creix **necessita més departaments, més coordinació i més control**, per exemple auditories. En canvi, en una empresa petita tot és més informal i una mateixa persona fa moltes feines. Però la teoria també avisa d'una cosa important: **la mida no és l'únic factor**, el sector i el tipus d'activitat també hi compten. Això ho recuperaré a les conclusions. **[PAUSA]**
-
-*(Transició)* Amb aquesta base, vaig triar tres empreses per comprovar-ho a la realitat.
+I, finalment, és un tema actual i útil per al meu futur en el món laboral.
 
 ---
 
-### Diapositiva 6 · Les tres empreses · ⏱ 1:00
+### Diapositiva 4 · Hipòtesi i objectius · ⏱ 1:20
 
-La primera és l'**Instituto Oftalmológico de Sabadell**, una clínica d'oftalmologia amb **14 treballadors**, o sigui, una petita empresa. Hi vaig entrevistar el gerent i fundador, i a més vaig poder analitzar el seu balanç oficial.
+A partir d'aquí em vaig fer una pregunta: **una empresa gran planifica de manera diferent que una de petita?** I vaig plantejar aquesta hipòtesi. [👉 Assenyala el requadre. 🐢 Llegeix-la a poc a poc, mirant el tribunal a cada final de frase.]
 
-La segona és **SuperFamily Cash**, un **Carrefour Express** franquiciat de Rubí amb **9 treballadors**, que per tant és una microempresa. Aquí vaig entrevistar el titular del negoci.
+«El pla d'empresa té un grau de formalització i detall superior en les empreses de major dimensió i assumeix un paper més estructurat en la planificació i la presa de decisions.» [⏸]
 
-I la tercera és el **Grupo Inditex**, amb més de **163.000 treballadors**, com a exemple de gran multinacional. D'Inditex, com he dit, només he fet servir documents públics.
+Dit amb altres paraules: jo esperava que, **com més gran fos una empresa, més detallat i més escrit tindria el pla, i més el faria servir per prendre decisions**. I, al revés, que les empreses petites planificarien d'una manera més informal, més del dia a dia.
 
-La idea era tenir els dos extrems. I la franquícia era interessant perquè **és molt petita però depèn d'una empresa molt gran**. Ja veureu que aquest cas dona molt de joc. **[PAUSA]**
-
-*(Transició)* Comencem per les entrevistes, que per mi és la part més interessant del treball.
+Per comprovar-ho, em vaig marcar un objectiu principal: analitzar si la dimensió d'una empresa influeix en el grau de detall del seu pla d'empresa. [✋ Compta amb els dits] Els objectius específics els he agrupat en tres passos: **primer, conèixer** la teoria sobre els tipus d'empresa, la seva organització i el pla d'empresa; **segon, comparar** empreses reals de mides diferents; i **tercer, contrastar** la teoria amb la pràctica per veure si la hipòtesi es confirma o es refuta. [👀] Recordeu aquests tres passos, perquè al final hi tornaré.
 
 ---
 
-### Diapositiva 7 · Les entrevistes · ⏱ 2:05
+### Diapositiva 5 · Metodologia · ⏱ 1:20
 
-A la **clínica** vaig trobar una organització força estructurada: jerarquia vertical i departaments, encara que alguns treballadors fan diverses tasques; per exemple, una recepcionista també porta la comptabilitat interna. Tenen **les funcions de cada lloc per escrit** i, quan van obrir, van redactar **un pla d'empresa propi**. A més, el pla **el revisen i l'actualitzen**: fan quadrants mensuals i anuals per preveure el material que necessitaran per a les intervencions i els guanys de la temporada següent. El que no tenen és cap auditoria formal.
+I com ho he fet? El treball té dues parts. [👉 Columna esquerra] Per a la **part teòrica** he fet servir els llibres d'Economia de quart d'ESO i de primer i segon de Batxillerat, i webs institucionals com la guia del pla d'empresa de la Generalitat, la Plataforma ONE del Ministeri, l'IDESCAT i l'INE.
 
-Al **Carrefour Express** la situació és molt diferent. Són nou persones i, com em va dir el titular, **«gairebé tothom fa de tot»**: caixa, reposició, neteja… No van fer un pla d'empresa propi, sinó que van seguir **el model estandarditzat de la central**, i aquest pla inicial **ja no el revisen**. Es guien per altres eines, com els objectius de vendes de Carrefour o el compte de resultats trimestral de la gestoria. I gairebé tot el màrqueting ve de la central, que defineix unes 4.000 referències.
+[👉 Columna dreta] La **part pràctica** és la més important i té tres eines. La primera són les **entrevistes presencials**: vaig passar el mateix qüestionari, de catorze preguntes en quatre blocs, a dues empreses, una clínica d'oftalmologia i un supermercat franquiciat. Fer servir el mateix qüestionari era important, perquè així les respostes es poden comparar. La segona és l'**anàlisi de balanços** amb comptes oficials. I la tercera és una **matriu d'avaluació**, on puntuo de l'1 al 5 set aspectes de la planificació de cada empresa.
 
-El que més em va sorprendre és que tenen **el punt mort molt ben calculat**. Tenen uns costos fixos de 321.000 euros l'any i un marge del 22,3 %, i això dona un punt mort d'**1,44 milions l'any, uns 4.000 euros al dia**. Ara venen uns 4.700, així que les vendes podrien baixar un **16 %** abans d'entrar en pèrdues. **[PAUSA]**
-
-Curiosament, **tots dos es van definir amb una formalització moderada**, i tots dos van dir que el control és necessari sigui quina sigui la mida. El titular del Carrefour ho va resumir així: *«No crec que una empresa fracassi només per la seva mida; moltes vegades el problema és no controlar els costos o no conèixer bé els clients.»* **[PAUSA]**
-
-*(Transició)* Si ara hi afegim Inditex i ho posem tot en una taula, es veuen algunes tendències.
+[👀 Mira el tribunal, to més seriós. 👉 Requadre taronja] I aquí vull deixar clara una cosa: **amb Inditex no vaig poder fer cap entrevista**, perquè és pràcticament impossible arribar a la direcció d'una multinacional així. Les seves dades surten de **fonts públiques**, com els estats financers auditats i els informes anuals. Per tant, **no conec el seu pla d'empresa intern**: analitzo el que la mateixa empresa publica.
 
 ---
 
-### Diapositiva 8 · Bloc 1: comparativa · ⏱ 1:30
+### Diapositiva 6 · Marc teòric · ⏱ 1:45
 
-En la **divisió del treball** es veu una escala: al supermercat hi ha polivalència total, a la clínica hi ha departaments però amb gent que fa diverses coses, i a Inditex hi ha departaments molt especialitzats i una estructura per cadenes, com Zara o Massimo Dutti.
+Passem al cos del treball, i comencem per la teoria. Me n'he quedat tres idees.
 
-En la **presa de decisions** passa una cosa curiosa. La clínica té **autonomia total**: decideix ella els preus, les promocions i on fa publicitat. En canvi, el Carrefour, tot i ser més petit, **depèn molt de la central**, i el seu marge és posar algun producte local i fer publicitat de barri. I a Inditex tot està **centralitzat a la seu** i és igual per a totes les botigues.
+[👉 Blocs de colors] La primera: **com es mesura la mida d'una empresa?** Segons la Comissió Europea, una microempresa té menys de 10 treballadors; una petita, entre 10 i 49; una mitjana, entre 50 i 249; i una gran empresa, 250 o més. També es pot mesurar per la facturació o pel balanç, però jo he fet servir el nombre de treballadors.
 
-En el **control**, la clínica i el Carrefour no tenen auditories comptables externes, mentre que Inditex, com a gran empresa que cotitza en borsa, té els comptes auditats i treballa amb la normativa internacional.
+I aquí hi ha una dada que em va sorprendre. [👉 El 94,2 %] A Catalunya, el 2025, hi havia 618.781 empreses, i el **94,2 %** no tenien assalariats o en tenien menys de deu. Les de 200 o més eren només el **0,5 %**. És a dir, gairebé totes les empreses que tenim al voltant són molt petites.
 
-Per tant, la conclusió d'aquest primer bloc és que **la formalització augmenta amb la mida**. Però el Carrefour ja ens avisa que **la mida no ho explica tot**: una botiga de nou persones pot tenir procediments força estandarditzats només perquè forma part d'una franquícia. **[PAUSA]**
+[👉 Fletxes] La segona idea és el **procés administratiu**: planificar, organitzar, dirigir i controlar. El pla d'empresa forma part de la planificació. Ajuda a decidir si un projecte és viable, i té apartats com el màrqueting, l'organització i, sobretot, la part econòmica i financera, que és la que acostuma a demanar més detall.
 
-*(Transició)* Per veure si això també passa amb els números, vaig analitzar els balanços.
+I la tercera idea és que, quan una empresa creix, **necessita més departaments, més coordinació i més control**, com ara auditories. En canvi, en una empresa petita tot és més informal i una mateixa persona fa moltes feines.
 
----
+[➕ AMPLIACIÓ OPCIONAL, +20 s] Hi ha una cita de l'empresari Jose Elías que m'ha fet pensar. Diu que gestionar una empresa de tres treballadors és més difícil que una de mil, perquè en una de gran l'estructura s'aguanta sola, i en una de petita tothom fa de tot i no hi ha rols definits.
 
-### Diapositiva 9 · Bloc 2: balanços · ⏱ 1:30
-
-Aquí només he pogut comparar la clínica amb Inditex, perquè **les petites empreses com la franquícia no publiquen els seus balanços**.
-
-L'escala és evident: 311.486 euros d'actiu contra **35.638 milions**. Però m'interessava més veure **com canvia l'estructura**.
-
-La clínica té més de la meitat de l'actiu en **instal·lacions i equipament mèdic**, uns 164.500 euros, i **zero existències**, perquè ven un servei, no productes. Inditex, en canvi, té més d'11.000 milions en botigues i infraestructures i 3.249 milions en estoc de roba.
-
-La clínica es finança amb **el capital dels socis**, uns 60.000 euros, i **un préstec bancari** d'uns 79.000; Inditex, sobretot amb **fons propis**, més de 20.000 milions.
-
-I la dada que trobo més interessant és el **fons de maniobra**. La clínica el té **positiu** i ha de vigilar la caixa, perquè si un cobrament es retarda es pot quedar sense liquiditat. Inditex deu als proveïdors **8.587 milions**, més del que té en existències i deutors junts. Per això el seu **fons de maniobra operatiu és negatiu**: cobra dels clients abans de pagar als proveïdors, gràcies al seu poder de negociació. Per tant, **la mida no només fa més grans les xifres, sinó que canvia la manera de gestionar els diners.** **[PAUSA]**
-
-*(Transició)* Per fer la comparació una mica més objectiva, vaig crear una matriu de puntuació.
+Però la teoria també avisa: **la mida no és l'únic factor**. El sector i el tipus d'activitat també hi influeixen. [⏸ 👀] Quedeu-vos amb aquesta idea, perquè la retrobarem a la part pràctica.
 
 ---
 
-### Diapositiva 10 · Matriu d'avaluació · ⏱ 1:25
+### Diapositiva 7 · Les tres empreses · ⏱ 1:10
 
-A la matriu he puntuat de l'1 al 5 **set aspectes**: si hi ha un pla d'empresa formal, el nivell de detall, com es defineixen els objectius, l'horitzó temporal, l'ús de l'anàlisi DAFO, les previsions econòmiques i la definició de responsabilitats. El màxim són 35 punts.
+Amb aquesta base, vaig triar tres empreses de mides i sectors diferents. [👉 Una per una, seguint els colors]
 
-Els resultats són aquests: **la clínica, 9 punts; el Carrefour Express, 20; i Inditex, 35.** **[PAUSA]**
+La primera és l'**Instituto Oftalmológico de Sabadell**, una clínica d'oftalmologia amb **14 treballadors**; per tant, una petita empresa. Hi vaig entrevistar el gerent i fundador, i també vaig poder analitzar el seu balanç oficial.
 
-Inditex arriba al màxim perquè, pel que publica, té plans de creixement de diversos anys, previsions financeres amb normativa internacional, una anàlisi contínua de riscos i responsabilitats molt definides. Però recordo que **aquesta puntuació està feta amb els seus informes públics, no amb el seu pla intern**.
+La segona és **SuperFamily Cash**, un **Carrefour Express** franquiciat de Rubí amb **9 treballadors**, que és una microempresa. Aquí vaig entrevistar el titular del negoci.
+
+I la tercera és el **Grupo Inditex**, amb més de **163.000 treballadors**, com a exemple de gran multinacional. D'Inditex, com ja he dit, només he fet servir documents públics.
+
+La idea era tenir els dos extrems, un negoci local i una multinacional. I la franquícia era especialment interessant, perquè **és molt petita però depèn d'una empresa molt gran**. Ja veureu que és el cas que més joc m'ha donat.
+
+---
+
+### Diapositiva 8 · Les entrevistes · ⏱ 2:30
+
+I ara arribem a la part que per mi és la més interessant: què em van explicar a les entrevistes. [👉 Columna verda]
+
+A la **clínica** vaig trobar una organització força estructurada. Tenen una jerarquia vertical i estan dividits per departaments, encara que alguns treballadors fan diverses tasques: per exemple, una recepcionista també porta la comptabilitat interna i els recursos humans. Tenen **les funcions de cada lloc per escrit** i, quan van obrir, van redactar **un pla d'empresa propi**. A més, el revisen i l'actualitzen: fan quadrants mensuals i anuals per preveure el material que necessitaran per a les intervencions i els guanys de la temporada següent. El que no tenen és cap auditoria formal.
+
+[👉 Columna taronja] Al **Carrefour Express** la situació és molt diferent. Són nou persones i, com em va dir el titular, **«gairebé tothom fa de tot»**: caixa, reposició, neteja... No van fer un pla d'empresa propi, sinó que van seguir **el model estandarditzat de la central**, i aquest pla inicial **ja no el revisen**. Es guien per altres eines, com els objectius de vendes que marca Carrefour o el compte de resultats que els prepara la gestoria cada trimestre. I gairebé tot el màrqueting ve de la central, que defineix unes 4.000 referències.
+
+I sabeu què em va sorprendre més? [⏸ 👀] [👉 Requadre taronja de la dreta] Que tenen **el punt mort molt ben calculat**. Tenen uns costos fixos de 321.000 euros l'any i un marge del 22,3 %. Això dona un punt mort d'**1,44 milions l'any, uns 4.000 euros al dia**. [🐢] Ara venen uns 4.700 euros diaris, així que les vendes podrien baixar un **16 %** abans d'entrar en pèrdues.
+
+[➕ AMPLIACIÓ OPCIONAL, +15 s] I un detall que em va semblar curiós: el sou del titular no està inclòs en aquests càlculs. Com que és autònom, el que guanya és el benefici que queda per sobre del punt mort.
+
+Un altre detall: tots dos es van definir amb **una formalització moderada**, i tots dos van dir que el control és necessari sigui quina sigui la mida. El titular del Carrefour ho va resumir així: [👀 Mira el tribunal, no la pantalla. 🐢] *«No crec que una empresa fracassi només per la seva mida; moltes vegades el problema és no controlar els costos o no conèixer bé els clients.»* [⏸]
+
+---
+
+### Diapositiva 9 · Bloc 1: comparativa · ⏱ 1:45
+
+Si ara hi afegim Inditex i ho posem tot en una taula, es veuen algunes tendències. [👉 Fila per fila, de dalt a baix]
+
+En la **divisió del treball** hi ha una escala clara. Al supermercat hi ha polivalència total; a la clínica hi ha departaments, però amb gent que fa diverses coses; i a Inditex hi ha departaments molt especialitzats, com finances, recursos humans, logística o disseny, i una estructura per cadenes, com Zara o Massimo Dutti.
+
+En la **presa de decisions** passa una cosa curiosa. La clínica té **autonomia total**: decideix ella els preus, les promocions i on fa publicitat. En canvi, el Carrefour, tot i ser més petit, **depèn molt de la central**, i el seu marge és afegir algun producte local i fer publicitat de barri. I a Inditex tot està **centralitzat a la seu** i és igual per a totes les botigues.
+
+[✂️ ES POT RETALLAR, −15 s] En el **control**, la clínica i el Carrefour no tenen auditories comptables externes, mentre que Inditex, com a gran empresa que cotitza en borsa, té els comptes auditats i treballa amb la normativa internacional.
+
+Per tant, què ens diu aquest primer bloc? [⏸] Que **la formalització augmenta amb la mida**. Però el Carrefour ens recorda la idea de la teoria: [🔊] **la mida influeix, però no ho explica tot**. Una botiga de nou persones pot tenir procediments força estandarditzats només perquè forma part d'una franquícia.
+
+---
+
+### Diapositiva 10 · Bloc 2: balanços · ⏱ 1:45
+
+Però, i amb els números? Passa el mateix? Per veure-ho vaig analitzar els balanços. Aquí només he pogut comparar la clínica amb Inditex, perquè **les petites empreses com la franquícia no publiquen els seus balanços**.
+
+L'escala, evidentment, és molt diferent: 311.486 euros d'actiu contra **35.638 milions**. Però m'interessava més veure **com canvia l'estructura**.
+
+[👉 Fila d'existències] La clínica té més de la meitat de l'actiu en **instal·lacions i equipament mèdic**, uns 164.500 euros, i **zero existències**, perquè ven un servei, no productes. Inditex, en canvi, té més d'11.000 milions en botigues i infraestructures i 3.249 milions en estoc de roba.
+
+[✂️ ES POT RETALLAR, −10 s] La clínica es finança amb **el capital dels socis**, uns 60.000 euros, i **un préstec bancari** d'uns 79.000; Inditex, sobretot amb **fons propis**, més de 20.000 milions.
+
+[👉 Requadres de la dreta] I la dada que trobo més interessant és el **fons de maniobra**, que indica si una empresa pot pagar els deutes a curt termini. La clínica el té **positiu** i ha de vigilar la caixa, perquè si un cobrament es retarda es pot quedar sense liquiditat. Inditex deu als proveïdors **8.587 milions**, més del que té en existències i deutors junts; per això el seu **fons de maniobra operatiu és negatiu**. Què vol dir això? [⏸] Que cobra dels clients al moment i paga als proveïdors més tard, gràcies al seu poder de negociació. Per tant, [🔊] **la mida no només fa més grans les xifres: canvia la manera de gestionar els diners.**
+
+---
+
+### Diapositiva 11 · Matriu d'avaluació · ⏱ 1:40
+
+Per fer la comparació més objectiva, vaig crear una matriu de puntuació. [👉 Llista d'ítems] He puntuat de l'1 al 5 **set aspectes**: si hi ha un pla d'empresa formal, el nivell de detall, com es defineixen els objectius, l'horitzó temporal, l'ús de l'anàlisi DAFO, les previsions econòmiques i la definició de responsabilitats. El màxim són 35 punts.
+
+[👉 Gràfic, barra per barra] Els resultats són aquests: **la clínica, 9 punts; el Carrefour Express, 20; i Inditex, 35.** [⏸ 2 segons]
+
+Inditex arriba al màxim perquè, pel que publica, té plans de creixement de diversos anys, previsions financeres amb normativa internacional, una anàlisi contínua de riscos i responsabilitats molt definides. Però recordo que **aquesta puntuació està feta a partir dels seus informes públics, no del seu pla intern**.
 
 El Carrefour queda en un nivell **moderat**, perquè gran part de la planificació **li ve feta per la central**.
 
-I aquí hi ha un resultat que crec que s'ha de comentar: **el Carrefour té menys treballadors que la clínica, però treu més punts**. Si la mida fos l'única explicació, hauria de ser al revés. Això reforça la idea que **el model de negoci, en aquest cas ser una franquícia, pot pesar tant com la mida**. **[PAUSA]**
-
-*(Transició)* I amb tot això arribo a les conclusions.
+I aquí hi ha un resultat que s'ha de comentar. [👀] Us heu fixat en el nombre de treballadors? **El Carrefour en té menys que la clínica, però treu més punts.** Si la mida fos l'única explicació, hauria de ser al revés. Per tant, ho tornem a veure: **la mida influeix, però no ho explica tot**. El model de negoci, en aquest cas ser una franquícia, pot pesar tant com la mida.
 
 ---
 
-### Diapositiva 11 · Conclusions · ⏱ 1:40
+### Diapositiva 12 · Objectius assolits · ⏱ 1:00
 
-Primer, crec que he complert els objectius: he après la teoria i l'he pogut comparar amb tres casos reals.
+[🚶 Fes un pas cap al tribunal: canvies de part.] I arribem a la tercera part, les conclusions. Primer: he complert els objectius que us he explicat al principi? [👉 Els tres passos]
 
-Pel que fa a la hipòtesi, la meva conclusió és que **es confirma, però amb matisos**.
+El primer pas era **conèixer** la teoria: he après com es classifiquen les empreses, com s'organitzen per dins i què és un pla d'empresa. El segon era **comparar** empreses reals: ho he fet amb tres casos, dues entrevistes, l'anàlisi de balanços i una matriu. I el tercer era **contrastar** la teoria amb la pràctica: ho he fet, i a més he comprovat una cosa que la teoria ja avisava, que el sector i el tipus d'activitat també compten.
 
-**Es confirma** perquè, si comparem els extrems, la diferència és molt clara. La multinacional té una planificació molt més formal, detallada i controlada que les empreses petites. Ho he vist a l'organització, als balanços i a la matriu, que passa de 9 a 35 punts.
-
-Però **amb matisos**, per dos motius. El primer és que **la mida no ho explica tot**: el sector i, sobretot, el model de negoci també hi compten molt. El Carrefour n'és l'exemple, perquè és la més petita però té més formalització, ja que ha de seguir els protocols de la central.
-
-El segon és que **tenir un pla d'empresa no vol dir fer-lo servir**. La clínica revisa i actualitza el seu pla, mentre que al Carrefour el pla inicial ja no es mira i es guien per les eines de la central. Això lliga amb una idea que ja sortia a la teoria: no és el mateix tenir un pla d'empresa formal que tenir altres documents de planificació. **[PAUSA]**
-
-Personalment, el que més m'emporto és que, **sigui quina sigui la mida, totes les empreses que he estudiat tenen molt clars els seus números**. **[PAUSA]**
-
-*(Transició)* Abans d'acabar, vull comentar les limitacions del treball.
+Per tant, crec que els objectius s'han assolit, amb les limitacions que comentaré al final.
 
 ---
 
-### Diapositiva 12 · Limitacions, futur i gràcies · ⏱ 0:45
+### Diapositiva 13 · La hipòtesi: es confirma, amb matisos · ⏱ 1:40
 
-He analitzat **només tres empreses, i de sectors molt diferents**, així que no puc generalitzar. A més, amb Inditex no vaig poder fer entrevista, no vaig poder aconseguir el balanç de la franquícia i el balanç de la clínica és de 2015.
+I ara, la pregunta més important: es confirma la hipòtesi? I, tornant a la pregunta del principi, planifiquen igual una botiga de barri i Inditex? [⏸ 👀] La meva resposta és que no: **la hipòtesi es confirma, però amb matisos**.
+
+[👉 Requadre verd] **Es confirma** perquè, si comparem els extrems, la diferència és molt clara: la multinacional té una planificació molt més formal, detallada i controlada que les empreses petites. Ho he vist a l'organització, als balanços i a la matriu, que passa de 9 a 35 punts.
+
+[👉 Requadre taronja] Però **amb matisos**, per dos motius. El primer, el que hem anat repetint: **la mida no ho explica tot**. El sector i, sobretot, el model de negoci també hi compten molt. El Carrefour n'és l'exemple: és la més petita, però té més formalització perquè segueix els protocols de la central.
+
+El segon motiu és que **tenir un pla d'empresa no vol dir fer-lo servir**. La clínica revisa i actualitza el seu pla, mentre que al Carrefour el pla inicial ja no es mira i es guien per les eines de la central. Això lliga amb una idea de la teoria: no és el mateix tenir un pla d'empresa formal que tenir altres documents de planificació. [⏸]
+
+[🔊 🐢 Frase final, més lenta i mirant el tribunal] Personalment, el que més m'emporto és que, **sigui quina sigui la mida, totes les empreses que he estudiat tenen molt clars els seus números.**
+
+---
+
+### Diapositiva 14 · Limitacions, futur i gràcies · ⏱ 1:00
+
+Abans d'acabar, vull ser honest amb les limitacions del treball. He analitzat **només tres empreses, i de sectors molt diferents**, així que no puc generalitzar els resultats. A més, amb Inditex no vaig poder fer entrevista, no vaig poder aconseguir el balanç de la franquícia i el balanç de la clínica és de 2015.
 
 Com a línies de futur, m'agradaria estudiar com **la digitalització i la intel·ligència artificial** estan canviant la planificació de les petites empreses, o com les franquícies influeixen en la gestió dels negocis de barri.
 
-I fins aquí la presentació. **Moltes gràcies per la vostra atenció.** Si teniu qualsevol pregunta, us la respondré encantat.
+[🚶 Torna al centre. 👀 Mira tot el tribunal. Somriu.] I fins aquí la meva presentació. **Moltes gràcies per la vostra atenció.** [⏸] Ara, si teniu cap pregunta, estaré encantat de respondre-la.
 
 ---
 
 **Notes sobre el guió**
-- La idea de la diapositiva 11 «tenir un pla ≠ fer-lo servir» és una **[interpretació]** feta a partir de les respostes a la pregunta 6 de les entrevistes i de l'apartat 5.3 del TDR. No apareix explícitament al punt 7. Crec que la pots defensar, però si no t'hi sents còmode, treu aquell paràgraf (són uns 20 segons).
-- Si decideixes corregir la matriu de la clínica (incidència 1), cal canviar la diapositiva 10 i la frase «de 9 a 35».
+- La idea de la diapositiva 13 «tenir un pla ≠ fer-lo servir» és una **[interpretació]** feta a partir de les respostes a la pregunta 6 de les entrevistes i de l'apartat 5.3 del TDR. No apareix explícitament al punt 7. Si no t'hi sents còmode, treu aquell paràgraf (uns 25 segons) i, a canvi, digues una de les ampliacions opcionals.
+- La cita de Jose Elías (ampliació de la diapositiva 6) i el sou del titular (ampliació de la diapositiva 8) són al TDR (apartat 3.2 i Annex II).
+- Si decideixes corregir la matriu de la clínica (incidència 1), cal canviar la diapositiva 11 i la frase «de 9 a 35».
 
 ---
 
-## D. Consells per a la defensa
+## D. Cómo hacer la defensa para sacar «Excel·lent» en cada criterio de la rúbrica
 
-**Què has de destacar**
-1. **Les entrevistes (diapo 7)** són la teva aportació personal. Parla'n amb seguretat i fes servir les cites reals.
-2. **El punt mort del Carrefour (1,44 M€, 4.000 €/dia, 16 %)** és la dada més potent i més fàcil d'entendre. Digues-la a poc a poc.
-3. **El cas Carrefour com a matís**: és el que demostra que has pensat i no t'has limitat a «confirmar» la hipòtesi. Als tribunals els agrada molt.
-4. **La distinció entre fonts**: entrevistes per a la clínica i el Carrefour, i fonts públiques per a Inditex. Diga-ho clar a la diapo 4 i recorda-ho a la 10.
+### D.1 La rúbrica, criterio por criterio
 
-**On fer pauses**
-- Després de llegir la hipòtesi (diapo 3): deixa que la llegeixin.
-- Després de les xifres del punt mort (diapo 7) i després de «9, 20 i 35» (diapo 10).
-- Abans de dir «es confirma, però amb matisos» (diapo 11): és la frase més important de tota la defensa.
+| Criterio | Qué pide para «Excel·lent» | Qué ya está hecho en el guion y las diapositivas | Qué tienes que hacer tú |
+|---|---|---|---|
+| **Gestualitat** | Postura natural, gestos que ayudan a entender, sin tics | Marcas ✋ 👉 🚶 en cada diapositiva | Practica los gestos del apartado D.2. Nada de bolígrafo en la mano ni manos en los bolsillos |
+| **Mirada** | Contacto visual con **todo** el público durante toda la exposición | Marcas 👀 en los momentos clave | Técnica «una frase, una persona» (D.3). No leas la pantalla |
+| **Volum i entonació** | Volumen para todos, entonación variada | Marcas 🔊 🐢 ⏸ | Habla para la última fila. Sube el tono en las preguntas y baja y ralentiza en las conclusiones (D.4) |
+| **Ritme i pronúncia** | Ni rápido ni lento, pausas que marcan ideas, pronunciación clara | Unas 140 palabras/min y pausas marcadas | Ensaya las cifras en voz alta (D.5). Los nervios te harán acelerar: frena a propósito |
+| **Ordre i estructura** | Te presentas, introducción–cuerpo–conclusión claras, buenos conectores | Diapositiva 2 nueva (índice en 3 partes). Frases de paso: «Comencem per la introducció», «Passem al cos del treball», «I arribem a la tercera part» | Di estas frases de transición tal cual: son las que el tribunal usa para puntuar este criterio |
+| **Vocabulari** | Léxico adecuado al tema y al grado de formalidad | Términos del TDR (punt mort, fons de maniobra, departamentalització) explicados con palabras sencillas | Evita coloquialismos y castellanismos (lista en D.6) |
+| **Sintaxi** | Frases correctas y no demasiado largas, sin muletillas | Frases cortas en el guion | Termina siempre la frase. Si te equivocas, para, respira y empieza la frase de nuevo |
+| **Claredat i concisió** | Se entiende todo, nada sobra | Una idea por diapositiva | No añadas explicaciones que no estén en el guion el día del examen |
+| **Densitat informativa** | **Repite** ideas clave, hace **preguntas retóricas** y pone **ejemplos** | Frase que se repite: «**la mida influeix, però no ho explica tot**» (diapositivas 6, 9, 11 y 13). Preguntas retóricas: «creieu que una botiga de barri i Inditex planifiquen igual?», «sabeu què em va sorprendre?», «us heu fixat…?». Ejemplos: la recepcionista que hace de comptable, el punto muerto de 4.000 €/día | Dilas como preguntas de verdad: mira al tribunal y espera 2 segundos |
+| **Mitjans de suport** | Diapositivas sin errores, con estilo uniforme y útiles | Mismo diseño y colores en todas. He evitado los errores del TDR (163.000 trabajadores, fondo de maniobra explicado bien) | Repasa la ortografía una vez más y prueba el archivo en el ordenador del instituto (D.9) |
+| **Conclusió** | Responde a la **hipótesis**, a las **preguntas** y a los **objetivos** de la introducción | Diapositiva 12 nueva (objetivos uno por uno) y diapositiva 13 (hipótesis + respuesta a la pregunta del principio) | No te la saltes nunca, aunque vayas mal de tiempo: si hay que recortar, recorta antes |
+| **Domini del tema** | Responde con rigor a las preguntas del tribunal | 15 preguntas con respuesta en el apartado E | Técnica de respuesta del apartado D.8 y el TDR con pósits |
+| **Atenció i interès** | Capta la atención, implica al público y adapta el discurso según su reacción | Pregunta inicial al tribunal, preguntas retóricas, cita real del titular | Observa al tribunal (D.7): si alguien pone cara de duda, añade una frase de explicación |
+| **Temps** | **18–20 minutos** (15–18 ya es solo «Bé») | Guion de ~19 min, con bloques ➕ opcionales y bloques ✂️ para recortar | Cronométrate en cada ensayo y apunta los tiempos (D.10) |
 
-**Com fer-ho**
-- No t'aprenguis el guió de memòria paraula per paraula. Aprèn-te **la frase inicial i la transició** de cada diapositiva, i explica la resta amb les teves paraules.
-- Assaja amb cronòmetre almenys tres vegades. Si et passes de 15:30, retalla la diapositiva 8 (pots dir només el paràgraf de les decisions i la conclusió).
-- Mira el tribunal, no la pantalla. Fes servir la diapositiva com a guia, no la llegeixis.
-- Porta el TDR imprès amb els annexos marcats amb post-its (Annex II, III, IV, V i la Taula 10). Si et pregunten per una xifra, la podràs ensenyar.
+---
 
-**Errors que has d'evitar**
-- ❌ Dir que coneixes el pla d'empresa d'Inditex o que vas «entrevistar» Inditex.
-- ❌ Dir «FM = AC − PC = −4.173 milions» (és incorrecte, mira la incidència 2).
-- ❌ Esmentar «OP1/OP2», «OKRs», «big data» o Amazon.
-- ❌ Dir 1.576.000 treballadors (són més de 163.000).
-- ❌ Dir que la hipòtesi està «totalment demostrada». Amb tres empreses, cap investigació ho permet.
-- ❌ Dir que la clínica és una microempresa (en té 14: és petita).
-- ❌ Correr a la part teòrica: no és el que puntua més.
+### D.2 Gestualidad: qué hacer con el cuerpo
+
+**Posición base (la de casi todo el tiempo)**
+- De pie, al lado de la pantalla (si eres diestro, mejor que la pantalla te quede a la derecha), con el cuerpo de cara al tribunal.
+- Pies separados a la anchura de los hombros y el peso repartido. **No te balancees** ni vayas pasando el peso de un pie a otro.
+- Manos juntas, sueltas, a la altura del ombligo (no entrelazadas con fuerza). Desde ahí salen todos los gestos y ahí vuelven.
+- Hombros relajados, espalda recta, barbilla paralela al suelo.
+
+**Gestos que funcionan en esta presentación concreta**
+
+| Momento | Gesto |
+|---|---|
+| «Tres parts», «tres passos», «tres idees» (diapositivas 2, 4 y 6) | Cuenta con los dedos: uno, dos, tres |
+| «La part que no es veu» (diapositiva 3) | Mano abierta, con la palma hacia arriba, hacia el público |
+| Comparar la clínica con Inditex (diapositiva 10) | Una mano baja (clínica) y la otra alta (Inditex) |
+| «9, 20 i 35» (diapositiva 11) | Mano que sube en tres escalones mientras dices los números |
+| «Es confirma… però amb matisos» (diapositiva 13) | Mano firme hacia abajo en «es confirma». En «però», gira la mano (palma arriba) |
+| Señalar la pantalla | Con **la mano entera y la palma abierta**, nunca con el dedo. Gírate solo tres cuartos, sin dar la espalda, y vuelve a mirar al tribunal **antes** de continuar hablando |
+
+**Movimiento (planificado, no paseando):**
+1. Empiezas al lado de la pantalla.
+2. Diapositiva 12 («I arribem a la tercera part»): da un paso hacia el tribunal. Marca visualmente que empieza la conclusión.
+3. Final («Moltes gràcies»): vuelve al centro, quieto, y sonríe.
+
+**Tics que hay que evitar (te bajarían a «Bé» o «Insuficient»):** manos en los bolsillos, brazos cruzados, tocarte el pelo, la cara o la ropa, jugar con el clicker, el bolígrafo o las tarjetas, girarte de espaldas para leer la pantalla, encogerte de hombros cuando dudas o mirar al suelo al terminar una frase.
+
+> **Truco:** grábate en vídeo con el móvil y míralo **sin sonido**. Así ves solo los gestos y los tics.
+
+---
+
+### D.3 Mirada
+
+- **«Una frase, una persona»:** cada frase la dices mirando a un miembro del tribunal y la siguiente, a otro. Ve alternando izquierda, centro y derecha. Incluye también a quien no te mira o no sonríe.
+- Cuando hagas una pregunta retórica, mira a los ojos a alguien y **espera 2 segundos**.
+- Si hay público además del tribunal, mira también a las últimas filas de vez en cuando.
+- **No leas la pantalla grande.** Si el ordenador está delante de ti, ponlo en *modo presentador* (en PowerPoint: Presentación con diapositivas → Usar vista del moderador). Verás tus notas y la siguiente diapositiva sin girarte.
+- Cifras y frases importantes (la hipótesis, «es confirma, però amb matisos», la última frase): dilas **mirando al tribunal**, no la pantalla.
+
+---
+
+### D.4 Voz: volumen, entonación, ritmo y pausas
+
+- **Volumen:** imagina que hablas a la persona de la última fila. En el primer minuto, mira si el tribunal se inclina hacia delante o arruga la frente: si es así, sube el volumen.
+- **Entonación según la frase:**
+  - Preguntas («Creieu que…?», «Què vol dir això?»): sube el tono al final.
+  - Cifras importantes: más despacio y con un pequeño silencio justo antes («un punt mort de… [pausa] 1,44 milions»).
+  - Conclusiones y última frase: tono más grave, más lento y con volumen firme.
+- **Pausas (⏸):** callar 1 o 2 segundos no es quedarse en blanco: el tribunal lo ve como seguridad. Haz pausa en cada cambio de diapositiva, después de cada pregunta retórica y antes y después de las frases clave.
+- **Respiración:** antes de empezar, respira lento: 4 segundos inspirando y 4 soltando el aire, dos veces. Si notas que te aceleras, aprovecha el cambio de diapositiva para respirar.
+- **Agua:** ten una botella cerca. Beber un sorbo es una pausa natural y nadie lo penaliza.
+
+---
+
+### D.5 Cómo pronunciar las cifras (ensáyalas en voz alta)
+
+| Cifra | Cómo decirla |
+|---|---|
+| 618.781 | sis-cents divuit mil set-cents vuitanta-u |
+| 94,2 % | noranta-quatre coma dos per cent |
+| 0,5 % | zero coma cinc per cent |
+| +163.000 | més de cent seixanta-tres mil |
+| 321.000 € | tres-cents vint-i-un mil euros |
+| 22,3 % | vint-i-dos coma tres per cent |
+| 1,44 M€ | u coma quaranta-quatre milions d'euros |
+| 4.000 / 4.700 € | quatre mil / quatre mil set-cents euros |
+| 311.486 € | tres-cents onze mil quatre-cents vuitanta-sis euros |
+| 35.638 M€ | trenta-cinc mil sis-cents trenta-vuit milions d'euros |
+| 164.500 € | cent seixanta-quatre mil cinc-cents euros |
+| 3.249 M€ | tres mil dos-cents quaranta-nou milions |
+| 8.587 M€ | vuit mil cinc-cents vuitanta-set milions |
+| 20.395 M€ | vint mil tres-cents noranta-cinc milions |
+
+---
+
+### D.6 Vocabulario y sintaxis: muletillas y errores que debes evitar
+
+**Muletillas («mots crossa»), que bajan Sintaxi y Claredat:** «o sigui», «bueno», «vale», «en plan», «tipo», «eh…», «és que…», «bàsicament», «llavors» repetido, «saps?». Si notas que vas a decir una, **calla medio segundo**: la pausa queda mucho mejor que la muletilla.
+
+**Castellanismos frecuentes:**
+
+| ❌ No digas | ✅ Di |
+|---|---|
+| bueno | bé / doncs |
+| vale | d'acord |
+| pues | doncs |
+| tenir que | haver de («he hagut de») |
+| en quant a | pel que fa a |
+| donar-se compte | adonar-se |
+| a nivell de | en / pel que fa a |
+| sinó (cuando es «si no») | si no |
+| la mitat de vegades | la meitat de les vegades |
+| empresa grande | empresa gran |
+
+**Registro:** es una exposición formal, pero no hace falta ser rebuscado. El guion ya usa un nivel adecuado: «és a dir», «per tant», «en canvi», «a més», «per acabar».
+
+---
+
+### D.7 Atención e interés: cómo «leer» al tribunal y adaptarte
+
+| Si ves… | Haz… |
+|---|---|
+| Cara de duda en el fondo de maniobra | Añade: «És a dir, Inditex cobra abans de pagar.» |
+| Asienten o toman notas | Vas bien: no repitas, sigue |
+| Miran el reloj o la hoja | Usa los bloques ✂️ y ve directo a la frase de conclusión de la diapositiva |
+| Alguien sonríe a la pregunta del principio | Míralo cuando respondas a esa pregunta en la diapositiva 13 |
+| Te quedas en blanco | Mira la diapositiva, lee el título en voz alta y sigue con la primera palabra clave que veas. Nadie lo nota si lo haces con calma |
+
+---
+
+### D.8 Preguntas del tribunal: cómo responder con rigor (Domini del tema)
+
+1. **Escucha la pregunta entera** sin interrumpir y mira a quien la hace.
+2. **Piensa 2 segundos.** Puedes decir: «D'acord, és una bona pregunta.» Solo una vez en toda la ronda de preguntas, no en cada respuesta.
+3. **Responde en tres pasos:** respuesta directa → dato de tu TDR que la apoya → matiz o limitación. Ejemplo: «Sí, la mida influeix. Ho veiem a la matriu, de 9 a 35 punts. Però el cas del Carrefour demostra que no és l'únic factor.»
+4. Mientras respondes, **mira a todo el tribunal**, no solo a quien preguntó.
+5. **Si no lo sabes:** «Això no ho he pogut analitzar al treball, però crec que…» o «És una limitació del treball». No te inventes nada.
+6. **Si te señalan un error** (por ejemplo, la matriz de la clínica o el fondo de maniobra): no lo discutas. Reconócelo con calma y explica qué cambia y qué no (respuestas 1 y 5 del apartado E). Reconocer un error con seguridad puntúa más que negarlo.
+7. Lleva **el TDR impreso con pósits** en: Annex II (Carrefour), Annex III (clínica), Annex IV y V (balances), Taula 6 y Taula 10. Si te preguntan una cifra, puedes enseñarla.
+
+---
+
+### D.9 Medios de apoyo y logística del día
+
+**Antes del día:**
+- Lleva la presentación en **tres sitios**: USB, PDF (por si el ordenador no tiene PowerPoint) y Drive o correo.
+- Si puedes, prueba el archivo **en el ordenador del aula**: que las fuentes y los colores se vean bien y que el gráfico de la diapositiva 11 aparezca.
+- Lleva un clicker (pasador de diapositivas) si tienes, o pide que te dejen usar las flechas del teclado.
+- Prepara unas **tarjetas pequeñas** con 3-4 palabras clave por diapositiva (no el guion entero), por si te bloqueas. Pregunta antes al tutor si las puedes usar.
+
+**El día:**
+- Llega 15 minutos antes, abre la presentación y deja la diapositiva 1 en pantalla completa.
+- Ropa arreglada pero cómoda (no hace falta traje). Que no tengas que tocártela.
+- Móvil en silencio y fuera del bolsillo.
+- Agua cerca.
+- **Reloj visible:** un reloj de pulsera o el cronómetro de la vista del moderador. Comprueba el tiempo en los puntos de control del apartado A.
+- Aprende de memoria **solo dos cosas**: la primera frase y la última. Lo demás, explícalo con tus palabras siguiendo las diapositivas.
+
+---
+
+### D.10 Plan de ensayos (5 ensayos, empezando como mínimo una semana antes)
+
+| Ensayo | Cómo | Objetivo |
+|---|---|---|
+| 1 | Lee el guion en voz alta con el cronómetro | Ver el tiempo real y marcar las frases que te cuestan |
+| 2 | De pie, **solo con las diapositivas**, sin el guion | Contarlo con tus palabras. Apunta qué te dejas |
+| 3 | **Grábate en vídeo** y evalúate con la tabla D.11 | Detectar tics, muletillas y dónde no miras |
+| 4 | Delante de familia o amigos, que te hagan preguntas del apartado E | Practicar las respuestas y la mirada con personas reales |
+| 5 | Ensayo general: de pie, con la ropa del día, el clicker y el cronómetro | Llegar al día con el tiempo controlado (18:30–19:30) |
+
+**Tabla de tiempos** (rellénala en cada ensayo):
+
+| Diapositiva | Objetivo | Ensayo 1 | Ensayo 3 | Ensayo 5 |
+|---|---|---|---|---|
+| 1–5 (introducción) | 4:55 | | | |
+| 6–11 (cuerpo) | 10:35 | | | |
+| 12–14 (conclusión) | 3:40 | | | |
+| **Total** | **~19:10** | | | |
+
+- Si te sale **menos de 18 minutos**: añade los bloques ➕ y alarga las pausas.
+- Si te sale **más de 20**: salta los bloques ✂️.
+
+---
+
+### D.11 Hoja de autoevaluación (después de ver tu vídeo)
+
+| Criterio | E / B / I | Qué mejorar |
+|---|---|---|
+| Gestualitat | | |
+| Mirada | | |
+| Volum i entonació | | |
+| Ritme i pronúncia | | |
+| Ordre i estructura | | |
+| Vocabulari | | |
+| Sintaxi (muletillas) | | |
+| Claredat i concisió | | |
+| Densitat informativa | | |
+| Mitjans de suport | | |
+| Conclusió | | |
+| Domini del tema | | |
+| Atenció i interès | | |
+| Temps | | |
+
+---
+
+### D.12 Contenido: qué destacar y qué no decir nunca
+
+**Destaca:**
+1. **Las entrevistas (diapositiva 8):** son tu aportación personal. Usa las citas reales.
+2. **El punto muerto del Carrefour** (1,44 M€, 4.000 €/día, 16 %): es el dato más potente y el que mejor se entiende.
+3. **El Carrefour como matiz:** demuestra que has pensado y no te has limitado a «confirmar» la hipótesis.
+4. **La distinción entre fuentes:** entrevistas en la clínica y el Carrefour, fuentes públicas en Inditex (diapositivas 5 y 11).
+
+**No digas nunca:**
+- ❌ Que conoces el plan de empresa de Inditex o que «entrevistaste» a Inditex.
+- ❌ «FM = AC − PC = −4.173 milions» (ver incidencia 2).
+- ❌ «OP1/OP2», «OKRs», «big data» ni Amazon.
+- ❌ 1.576.000 trabajadores (son más de 163.000).
+- ❌ Que la hipótesis está «totalmente demostrada».
+- ❌ Que la clínica es una microempresa (tiene 14 trabajadores: es pequeña).
 
 ---
 
