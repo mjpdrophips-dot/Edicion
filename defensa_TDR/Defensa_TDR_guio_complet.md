@@ -108,7 +108,7 @@ Els temps inclouen les pauses, el temps d'assenyalar la pantalla i el canvi de d
 
 **Disseny coherent (per a tota la presentació):** fons blanc a les diapositives de contingut i fons blau petroli fosc (#0F4C5C) a la portada, a la pregunta inicial i al tancament. Cada empresa té sempre el mateix color: **Clínica = verd blavós (#1B998B)**, **Carrefour Express = taronja (#E36414)**, **Inditex = blau pissarra (#3D405B)**. Títols en Cambria i text en Calibri. Poques paraules per diapositiva: una idea per pantalla.
 
-**Imatges:** totes les imatges reals surten del teu TDR (qüestionaris, organigrames, balanços i compte de resultats d'Inditex). Hi ha **6 espais per a fotos** (diapositives 2, 4, 15, 16 i 17) que ara mostren un requadre de color amb una icona. Si hi poses fotos, que siguin **teves** (la botiga de Rubí, la clínica, fetes amb permís) o fotos lliures marcades com a **«Imatge il·lustrativa»**, perquè el tribunal no es pensi que són les empreses estudiades si no ho són.
+**Imatges:** les imatges de documents surten del teu TDR (qüestionaris, organigrames, balanços i compte de resultats d'Inditex). A més, hi ha **fotos pròpies** de les dues empreses entrevistades: la façana del Carrefour Express de Rubí (diapositives 2 i 12), l'interior de la botiga (14), l'entrada de la clínica (12) i la recepció (13). Totes porten la nota «Foto pròpia». Les caselles d'Inditex (diapositives 2 i 12) mostren un requadre de color amb una icona. Si el tribunal pregunta per les fotos, digues que les vas fer tu el dia de les entrevistes.
 
 ---
 
